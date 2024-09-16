@@ -22,4 +22,5 @@ Perks use the following .json syntax:
 }
 ```
 
+
 The Minecraft wiki specifies the vanilla attribute ids [here](https://minecraft.fandom.com/wiki/Attribute#Attributes_available_on_all_living_entities)
