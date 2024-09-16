@@ -1,6 +1,7 @@
 Perks use the following .json syntax: 
 
 ```
+{
     "name": A name to reference in any module
     "maxLevel": Defaults to infinite
     "visible": Whether the perk shows up in the tooltip for modules. Defaults to true
@@ -18,4 +19,5 @@ Perks use the following .json syntax:
             ]
         }
     ]
+}
 ```
