@@ -9,7 +9,7 @@ Perks use the following .json syntax:
     "displayColor": Either a custom hex color, f.e.: #cd0067, or an inbuilt formatting: "BLACK", "DARK_BLUE", "DARK_GREEN", "DARK_AQUA", "DARK_RED", "DARK_PURPLE", "GOLD", "GRAY", "DARK_GRAY", "BLUE", "GREEN", "AQUA", "RED", "LIGHT_PURPLE", "YELLOW", "WHITE", "OBFUSCATED", "BOLD", "STRIKETHROUGH", "UNDERLINE", "ITALIC", defaults to "gold"
     "attributes": [
         {
-            "name": See [here for Vanilla attributes](https://minecraft.fandom.com/wiki/Attribute#Attributes_available_on_all_living_entities)
+            "name": See below
             "modifiers": [
                 {
                     "operation": Either 0, 1 or 2: 0 - Add, 1 - Multiply base value, 2 - Multiply total
@@ -21,3 +21,5 @@ Perks use the following .json syntax:
     ]
 }
 ```
+
+The Minecraft wiki specifies the vanilla attribute ids [here](https://minecraft.fandom.com/wiki/Attribute#Attributes_available_on_all_living_entities)
