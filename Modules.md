@@ -18,3 +18,5 @@ Modules use the following .json syntax:
     "action": The most complex one. See built-in modules for examples. For up-to-date syntax, see below
 }
 ```
+
+Action syntax is specified [here](https://github.com/Fayenora/Robotics/blob/8e12abe6bfeb7e1c7651dddb4c5f7f027316fcb3/src/main/java/com/io/norabotics/definitions/robotics/ModActions.java#L61)
