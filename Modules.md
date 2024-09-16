@@ -1,5 +1,20 @@
 Modules use the following .json syntax: 
 
 ```
-
+{
+    "items": An ingredient as specifiable in a recipe. All matching item stacks will have the behavior of this module in addition to any other modules that apply to that item stack
+    "slots": f.e. ["sensor", "core"] A list of slot types this module can fit into. Viable are: "core", "fist", "feet", "sensor", "skin", "reactor". 
+             Specifying modules for primary slots is also possible, but currently not supported, use on your own risk: "head", "body", "left_arm", "right_arm", "left_leg", "right_leg"
+    "cooldown": Cooldown in ticks, defaults to 0
+    "duration": Duration in ticks for any actions that may require it, defaults to 0
+    "energyCost": defaults to 0
+    "texture": A resource location pointing to an overlay texture, defaults to none
+    "perks": [
+        {
+            "name": Any perk name
+            "level": defaults to 1
+        }
+    ], 
+    "action": 
+}
 ```
