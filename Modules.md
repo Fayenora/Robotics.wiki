@@ -15,7 +15,7 @@ Modules use the following .json syntax:
             "level": defaults to 1
         }
     ], 
-    "action": The most complex one. See built-in modules for examples. For up-to-date syntax, see below
+    "action": The most complex one. See built-in modules for examples. For up-to-date syntax, see below. Defaults to none
 }
 ```
 
