@@ -19,4 +19,36 @@ Modules use the following .json syntax:
 }
 ```
 
-Action syntax is specified [here](https://github.com/Fayenora/Robotics/blob/8e12abe6bfeb7e1c7651dddb4c5f7f027316fcb3/src/main/java/com/io/norabotics/definitions/robotics/ModActions.java#L61)
+Current action syntax is specified [here](https://github.com/Fayenora/Robotics/blob/8e12abe6bfeb7e1c7651dddb4c5f7f027316fcb3/src/main/java/com/io/norabotics/definitions/robotics/ModActions.java#L61)
+
+Some common examples will include:
+
+## An effect module
+
+```
+"action": {
+    "name": "norabotics:effect"
+    "displayColor": Same as for perks, defaults to white
+    "effects": [
+        {
+            "type": See below
+            "duration": Effect duration in ticks, defaults to 600 (30 seconds)
+            "amplifier": Effect level. Note that 0 -> Level 1, 1 -> Level 2, etc. Defaults to 0
+            "visible": Whether the effect should show bubbles, defaults to true
+        }
+    ]
+}
+```
+A list of effect ids can be found on the [Minecraft Wiki](https://minecraft.fandom.com/wiki/Effect#Effect_list)
+
+## A dash module
+
+```
+"action": {
+    "name": "norabotics:dash"
+    "displayColor": Same as for perks, defaults to green
+    "direction": Dash direction: "up", "down" or "look" for entity look direction
+    "force": Speed of dash, defaults to 0.5
+    "impact": Strength of knockback and knocked up debris on impact, defaults to 0, range 0-20
+}
+```
