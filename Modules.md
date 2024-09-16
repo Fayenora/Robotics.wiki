@@ -23,7 +23,7 @@ Current action syntax is specified [here](https://github.com/Fayenora/Robotics/b
 
 Some common examples will include:
 
-## An effect module
+### An effect module
 
 ```
 "action": {
@@ -41,7 +41,7 @@ Some common examples will include:
 ```
 A list of effect ids can be found on the [Minecraft Wiki](https://minecraft.fandom.com/wiki/Effect#Effect_list)
 
-## A dash module
+### A dash module
 
 ```
 "action": {
